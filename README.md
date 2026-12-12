@@ -5,7 +5,7 @@ I'm a CS student at Cornell University. Feel free to connect with me or reach ou
 In my free time I am...
 - Investigating how agents can be utilized to help optimize inference through quantization
 - Working on benchmarking the results of QuantPort: Can the quantized models perform agentic tasks well?
-- Updating my app Rallor (Duolingo for people in tech)
+- Interested in investigating agent loop evaluation and optimizations
 
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/chriszhang83/)
